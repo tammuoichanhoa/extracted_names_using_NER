@@ -1,2 +1,7 @@
 .venv/
+<<<<<<< HEAD
 data/
+=======
+venv/
+data/
+>>>>>>> 5ae5462 (add statistic)
