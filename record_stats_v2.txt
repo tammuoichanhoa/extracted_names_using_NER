@@ -1,0 +1,38 @@
+/home/dev/ner/anninhthudo/articles.csv	14784
+/home/dev/ner/baocamau/articles.csv	35918
+/home/dev/ner/baocantho/articles.csv	155637
+/home/dev/ner/baodanang/articles.csv	283759
+/home/dev/ner/baodautu/articles.csv	145470
+/home/dev/ner/baodongkhoi/articles.csv	128043
+/home/dev/ner/baodongnai/articles.csv	213949
+/home/dev/ner/baogialai/articles.csv	406461
+/home/dev/ner/baohaiphong/articles.csv	371198
+/home/dev/ner/baolamdong/articles.csv	62590
+/home/dev/ner/baolaocai/articles.csv	144276
+/home/dev/ner/baolongan/articles.csv	158098
+/home/dev/ner/baophapluat/articles.csv	495326
+/home/dev/ner/baothainguyen/articles.csv	51810
+/home/dev/ner/baoxaydung/articles.csv	527518
+/home/dev/ner/bnews/articles.csv	317651
+/home/dev/ner/cafebiz/articles.csv	389506
+/home/dev/ner/cafef/articles.csv	662437
+/home/dev/ner/congly/articles.csv	268796
+/home/dev/ner/daibieunhandan/articles.csv	299481
+/home/dev/ner/genk/articles.csv	122515
+/home/dev/ner/giadinhsuckhoedoisong/articles.csv	398869
+/home/dev/ner/kenh14/articles.csv	795041
+/home/dev/ner/mattran/articles.csv	26876
+/home/dev/ner/nguoiquansat/articles.csv	197825
+/home/dev/ner/nhandan/articles.csv	430516
+/home/dev/ner/nongnghiepmoitruong/articles.csv	310210
+/home/dev/ner/sggp/articles.csv	566855
+/home/dev/ner/soha/articles.csv	1247030
+/home/dev/ner/tinnhanhchungkhoan/articles.csv	314863
+/home/dev/ner/vietbao/articles.csv	63192
+/home/dev/ner/vietnamnet/articles.csv	1135328
+/home/dev/ner/vietnamplus/articles.csv	502600
+/home/dev/ner/vneconomy/articles.csv	205250
+/home/dev/ner/vtv/articles.csv	601143
+
+
+TỔNG SỐ RECORD = 8,940,255/12,050,821
