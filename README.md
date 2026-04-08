@@ -38,7 +38,7 @@ Kết quả được lưu vào file CSV với cấu trúc: `article_id | list_na
 
 ### 1. Clone hoặc tải mã nguồn
 ```bash
-cd /data/BA_workspace/extract_name_using_NER
+git clone https://github.com/tammuoichanhoa/extracted_names_using_NER.git
 ```
 
 ### 2. Tạo Virtual Environment
