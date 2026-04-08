@@ -1,0 +1,10 @@
+File: /mnt/drive2/article_images_with_local.csv
+Size: 3316413414 bytes (3.09 GB)
+Records (excluding header): 10492408
+Header: ['id', 'article_id', 'image_path', 'sequence_number', 'created_at', 'category_id', 'category_name', 'local_path']
+First 5 rows:
+['019a9533-70e5-72e0-bb4e-5624e8f9a8c8', '019a9533-70e1-7af3-839a-daf62e5a6016', 'https://sohanews.sohacdn.com/zoom/600_315/160588918557773824/2025/10/3/avatar1759505805752-1759505806194796325945-0-0-733-1400-crop-1759505967021168164631.png', '1', '2025-11-18 04:22:47.775919', 'phap-luat', 'Pháp luật', '/mnt/drive2/baoanh_crawler/soha/019a9533-70e1-7af3-839a-daf62e5a6016_img_1.png']
+['019a9533-70e5-72e0-bb4e-56346f18287f', '019a9533-70e1-7af3-839a-daf62e5a6016', 'https://sohanews.sohacdn.com/icons/soha-1200x630.jpg', '2', '2025-11-18 04:22:47.775919', 'phap-luat', 'Pháp luật', '/mnt/drive2/baoanh_crawler/soha/019a9533-70e1-7af3-839a-daf62e5a6016_img_2.jpg']
+['019a9533-70e5-72e0-bb4e-5640b0d1c622', '019a9533-70e1-7af3-839a-daf62e5a6016', 'https://sohanews.sohacdn.com/160588918557773824/2025/10/3/huong-1759505805837-17595058062211132142476.jpg', '3', '2025-11-18 04:22:47.775919', 'phap-luat', 'Pháp luật', '/mnt/drive2/baoanh_crawler/soha/019a9533-70e1-7af3-839a-daf62e5a6016_img_3.jpg']
+['019a9533-70e5-72e0-bb4e-5655c1036386', '019a9533-70e1-7af3-839a-daf62e5a6016', 'https://sohanews.sohacdn.com/160588918557773824/2025/10/3/hoang-huong2-1759505806983-17595058071941791786660.jpg', '4', '2025-11-18 04:22:47.775919', 'phap-luat', 'Pháp luật', '/mnt/drive2/baoanh_crawler/soha/019a9533-70e1-7af3-839a-daf62e5a6016_img_4.jpg']
+['019a9533-70e5-72e0-bb4e-5661a8af0425', '019a9533-70e1-7af3-839a-daf62e5a6016', 'https://sohanews.sohacdn.com/160588918557773824/2025/10/3/avatar1759498182334-17594981832041733555315.png', '5', '2025-11-18 04:22:47.775919', 'phap-luat', 'Pháp luật', '/mnt/drive2/baoanh_crawler/soha/019a9533-70e1-7af3-839a-daf62e5a6016_img_5.png']
