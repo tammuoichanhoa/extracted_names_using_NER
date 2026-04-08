@@ -1,12 +1,3 @@
-cafef_articles_extracted_person_names.csv	447936
-soha_articles_extracted_person_names.csv	980153
-vietnamnet_articles_extracted_person_names.csv	963906
-vietnamplus_articles_extracted_person_names.csv	380889
-vtv_articles_extracted_person_names.csv	374718
-TOTAL	3147602
-
-
-
 anninhthudo_articles_extracted_person_names.csv	11105
 baocamau_articles_extracted_person_names.csv	35631
 baocantho_articles_extracted_person_names.csv	134589
@@ -41,3 +32,4 @@ TOTAL	5954504
 
 
 TOTAL 9 102 106
+
