@@ -200,16 +200,16 @@ python main.py --input articles.csv --output result.csv
 ```bash
 python main.py \
   --inputs \
-    /data/BA_workspace/exported_data/dantri/articles.csv \
-    /data/BA_workspace/exported_data/vnexpress/articles.csv \
-    /data/BA_workspace/exported_data/thoibao/articles.csv \
-  --output-dir /data/BA_workspace/extract_name_using_NER/lastest_news/
+    /path/to/data/source1/articles.csv \
+    /path/to/data/source2/articles.csv \
+    /path/to/data/source3/articles.csv \
+  --output-dir /path/to/output/directory/
 ```
 
 ### Ví dụ 3: Kiểm tra nhanh
 ```bash
 python main.py \
-  --input /data/BA_workspace/exported_data/news_db_14_3_26_to_7_4_26/news_db/articles.csv \
+  --input /path/to/data/articles.csv \
   --output test_output.csv \
   --max-articles 50
 ```
@@ -389,7 +389,7 @@ Sử dụng `aggregation_strategy="simple"` để nhóm các token liên tiếp 
 ## Licese & Tác Giả
 
 - **Mô hình NER:** NlpHUST (Trường Đại học Bách Khoa - Đại học Quốc gia Hà Nội)
-- **Script xử lý:** [Your Name/Organization]
+- **Script xử lý:** [BaoAnhTrinhnh](https://github.com/tammuoichanhoa)
 
 ---
 
