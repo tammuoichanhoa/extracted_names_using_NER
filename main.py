@@ -14,8 +14,8 @@ from transformers import AutoModelForTokenClassification, AutoTokenizer, pipelin
 
 
 MODEL_NAME = "NlpHUST/ner-vietnamese-electra-base"
-DEFAULT_INPUT = Path("data/thoibao/articles.csv")
-DEFAULT_OUTPUT = Path("data/thoibao/extracted_person_names.csv")
+DEFAULT_INPUT = Path("/data/BA_workspace/exported_data/news_db_14_3_26_to_7_4_26/news_db/articles.csv")
+DEFAULT_OUTPUT = Path("/data/BA_workspace/extract_name_using_NER/lastest_news/extracted_person_names_14_3_26_to_7_4_26.csv")
 BATCH_SIZE = 128
 CHUNK_WORDS = 180
 

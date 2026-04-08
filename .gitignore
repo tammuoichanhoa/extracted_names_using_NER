@@ -1,7 +1,5 @@
 .venv/
-<<<<<<< HEAD
 data/
-=======
-venv/
-data/
->>>>>>> 5ae5462 (add statistic)
+lastest_news/
+record_stats.txt
+
