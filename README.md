@@ -151,15 +151,14 @@ python main.py \
 ---
 
 ## Tham Số Dòng Lệnh
-
-| Tham số | Loại | Mặc định | Mô Tả |
-|--------|------|---------|-------|
-| `--input` | Path | `/data/BA_workspace/exported_data/news_db_14_3_26_to_7_4_26/news_db/articles.csv` | Đường dẫn file CSV đầu vào (chế độ một file) |
-| `--output` | Path | `/data/BA_workspace/extract_name_using_NER/lastest_news/extracted_person_names_14_3_26_to_7_4_26.csv` | Đường dẫn file CSV đầu ra (chế độ một file) |
-| `--inputs` | Path[] | - | Danh sách file CSV đầu vào (chế độ nhiều file) |
-| `--output-dir` | Path | - | Thư mục lưu kết quả khi xử lý nhiều file |
-| `--batch-size` | int | 128 | Số đoạn văn bản xử lý trong một lần |
-| `--max-articles` | int | - | Giới hạn số bài báo cần xử lý (tùy chọn) |
+| Tham số | Loại | Mặc định | Mô tả |
+|--------|------|----------|------|
+| `--input` | Path | `/path/to/data/articles.csv` | File CSV đầu vào (1 file) |
+| `--output` | Path | `/path/to/output/output.csv` | File CSV đầu ra |
+| `--inputs` | Path[] | - | Nhiều file CSV đầu vào |
+| `--output-dir` | Path | - | Thư mục lưu kết quả |
+| `--batch-size` | int | 128 | Số đoạn xử lý/lần |
+| `--max-articles` | int | - | Giới hạn số bài |
 
 ---
 
@@ -389,7 +388,7 @@ Sử dụng `aggregation_strategy="simple"` để nhóm các token liên tiếp 
 ## Licese & Tác Giả
 
 - **Mô hình NER:** NlpHUST (Trường Đại học Bách Khoa - Đại học Quốc gia Hà Nội)
-- **Script xử lý:** [BaoAnhTrinhnh](https://github.com/tammuoichanhoa)
+- **Script xử lý:** [BaoAnhTrinh](https://github.com/tammuoichanhoa)
 
 ---
 
